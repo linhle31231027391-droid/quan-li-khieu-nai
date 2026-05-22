@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_crm_service_root" name="CRM Service" sequence="35"/>
+    <menuitem id="menu_complaint_ticket" name="Complaint Tickets" parent="menu_crm_service_root" action="action_complaint_ticket" sequence="10"/>
+    <menuitem id="menu_crm_kpi_dashboard" name="CRM KPI Dashboard" parent="menu_crm_service_root" action="action_crm_kpi_leads" sequence="20"/>
+    <menuitem id="menu_customer_satisfaction" name="Customer Satisfaction" parent="menu_crm_service_root" action="action_customer_satisfaction" sequence="30"/>
+
+    <menuitem id="menu_crm_service_reports" name="Reports" parent="menu_crm_service_root" sequence="40"/>
+    <menuitem id="menu_report_complaint_severity" name="Complaint by Severity" parent="menu_crm_service_reports" action="action_complaint_by_severity" sequence="10"/>
+    <menuitem id="menu_report_complaint_state" name="Complaint by Status" parent="menu_crm_service_reports" action="action_complaint_by_state" sequence="20"/>
+    <menuitem id="menu_report_late_sla" name="Late SLA Complaints" parent="menu_crm_service_reports" action="action_complaint_sla_late" sequence="30"/>
+    <menuitem id="menu_report_fail_reason" name="Fail Reason Analysis" parent="menu_crm_service_reports" action="action_fail_reason_analysis" sequence="40"/>
+</odoo>
